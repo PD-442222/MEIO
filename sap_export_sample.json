@@ -1,0 +1,48 @@
+{
+  "products": [
+    {
+      "material_id": "FG-1001",
+      "description": "Widget A",
+      "demand_mean_per_day": 480,
+      "demand_std_dev_per_day": 110,
+      "holding_cost_per_unit": {
+        "factory": 1.2,
+        "dc": 1.5,
+        "retail": 2.0
+      },
+      "lead_time_days": {
+        "factory": 18,
+        "dc": 8,
+        "retail": 3
+      },
+      "service_level": 0.95,
+      "capacity": {
+        "factory": 15000,
+        "dc": 4000,
+        "retail": 1200
+      }
+    },
+    {
+      "material_id": "FG-2005",
+      "description": "Gadget B",
+      "demand_mean_per_day": 250,
+      "demand_std_dev_per_day": 60,
+      "holding_cost_per_unit": {
+        "factory": 0.9,
+        "dc": 1.1,
+        "retail": 1.7
+      },
+      "lead_time_days": {
+        "factory": 25,
+        "dc": 12,
+        "retail": 4
+      },
+      "service_level": 0.98,
+      "capacity": {
+        "factory": 12000,
+        "dc": 3200,
+        "retail": 900
+      }
+    }
+  ]
+}
